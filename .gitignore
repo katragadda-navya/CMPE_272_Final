@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+test_4gb.bin
+received-a/
+received-b/
+received-a-test/
+received-b-test/
+*.part
+*.bad-*
+approach-a-mtls-stream/certs/*.key
+approach-a-mtls-stream/certs/*.crt
+approach-a-mtls-stream/certs/*.csr
+approach-a-mtls-stream/certs/*.srl
+keys/*private*.pem
+keys/*public*.pem
