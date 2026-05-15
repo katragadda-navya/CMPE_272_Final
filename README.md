@@ -95,21 +95,6 @@ print('receivedB', sha256_file('received-b/test_4gb.bin'))
 PY
 ```
 
-## 5. Demo video checklist
-
-Record a 3-5 minute YouTube demo showing:
-
-1. The repository layout: `approach-a-mtls-stream/`, `approach-b-envelope/`, `common/`, `README.md`, `DESIGN.md`, `AI_NOTES.md`.
-2. Creation of `test_4gb.bin`.
-3. Approach A receiver and sender running successfully.
-4. Approach B receiver and sender running successfully.
-5. SHA-256 hashes matching for original and both received files.
-6. A short explanation that wrong certificates/keys and tampered chunks fail verification.
-
-Paste the YouTube link into the exam document under Question 10(b), and include the same link in your email to `coolprofsinn@gmail.com` with subject `CMPE 272 Final question 10`.
-
-## 6. Notes for grading
-
 - Secrets are generated locally and are not committed in a real submission.
 - Loopback `127.0.0.1` is used for the demo, but both designs treat the network as hostile.
 - The code never loads the 4 GB file into memory at once.
